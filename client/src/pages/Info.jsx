@@ -70,7 +70,7 @@ function scrollTo(id) {
 const GUIDE_LINKS = [
   { label: 'the work & innovation', sub: 'projects, built and shipped', id: 'projects' },
   { label: 'the full resume', sub: 'experience, education, certs', id: 'resume' },
-  { label: 'why ed-tech, why now', sub: 'the reasons behind the work', id: 'about' },
+  { label: 'why this work, why now', sub: 'the reasons behind it', id: 'about' },
   { label: 'research takes & analysis', sub: 'reviews, writing, understanding', id: 'writing' },
 ]
 
@@ -154,24 +154,28 @@ function HeroSection() {
         <div className="hero-panel">
           <div className="kicker">
             <span className="kicker__dot" />
-            woman engineer · building a smarter, more educated society
+            woman engineer · building AI that's teachable, predictable, and safe to trust
           </div>
           <div className="avatar">BH</div>
           <h1 className="headline">Hi, I'm<br /><span className="headline-gradient">Blessy.</span></h1>
           <p className="subtext">
-            I believe the cleverest way to build a better society is to rebuild
-            how it learns. I design the small techniques, and the systems
-            behind them, that make tech click, so anyone, anywhere, can learn
-            anything.
+            I believe the people who get the most out of AI are the ones who
+            understand how it actually works, well enough to predict what it
+            will say and use it deliberately, not just prompt and hope. I care
+            most about getting that right in high-stakes fields like medicine,
+            where a wrong, confident answer can actually hurt someone.
           </p>
           <div className="research-interests">
             <span className="eyebrow">research interests</span>
             <p>
-              How AI tutors should support human tutors instead of replacing them.
-              Where a person needs to stay in the loop when a system is making a
-              pedagogical call. How feedback from the human expert becomes a safe,
-              auditable rule instead of an opaque adjustment. Most of my current
-              work is multi-agent systems, applied to education.
+              Teachable: how an agent learns from incomplete, human-written
+              rules, like clinical guidelines, and infers the conditions
+              nobody wrote down. Predictable: how it estimates its own
+              confidence and recognizes when a situation falls outside what
+              it was taught, so it pauses or asks instead of guessing.
+              Correctable: what kind of feedback actually helps it recover
+              after a mistake. My work is multi-agent systems, first applied
+              to education, now increasingly aimed at medicine.
             </p>
           </div>
         </div>
@@ -250,7 +254,7 @@ function WhoIAmSection() {
               <span className="id-callout__text">MULTI-AGENT SAAS ARCHITECTURE</span>
             </li>
             <li className="id-callout">
-              <span className="id-callout__text">WOMAN ENGINEER, BUILDING EDUCATION INTO TECH</span>
+              <span className="id-callout__text">WOMAN ENGINEER, BUILDING AI CLINICIANS CAN TRUST</span>
             </li>
             <li className="id-callout">
               <span className="id-callout__text">AI AGENTS &amp; LLM SYSTEMS</span>
@@ -259,7 +263,7 @@ function WhoIAmSection() {
               <span className="id-callout__text">TEACHING &amp; TECHNICAL WRITING</span>
             </li>
             <li className="id-callout">
-              <span className="id-callout__text">BUILDING A SMARTER SOCIETY, ONE LEARNER AT A TIME</span>
+              <span className="id-callout__text">TEACHABLE, PREDICTABLE, CORRECTABLE AI AGENTS</span>
             </li>
           </ul>
         </div>
@@ -399,6 +403,16 @@ const PROJECTS = [
     badge: 'in progress',
     longest: true,
     frame: 'infrastructure for agents that hand off to each other, and eventually to a person, without losing context.',
+    link: null,
+  },
+  {
+    id: 'quiet-signals',
+    title: 'Quiet Signals',
+    desc: 'a nurse-feedback layer for remote patient monitoring. corrections in plain language become reviewed, expiring, per-patient rules instead of one-size-fits-all alert thresholds. idea stage, write-up in progress.',
+    tech: ['Clinical AI', 'Multi-Agent', 'Human-in-the-loop'],
+    badge: 'idea stage',
+    longest: false,
+    frame: 'the clearest real-world test of teachable, predictable AI so far: a nurse\'s correction becomes an auditable rule, not a black-box adjustment.',
     link: null,
   },
 ]
