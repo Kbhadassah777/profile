@@ -38,11 +38,11 @@ function ScrollProgress() {
 
 const TICKER_ITEMS = [
   'Attention is all you need (allegedly)', '·',
-  'GPT-2 from scratch because why not', '·', 'Context windows stress me out', '·',
-  'Multi-agent chaos engineer', '·', 'Shipping before it\'s ready since forever', '·',
-  'NLP refresher arc', '·', 'Still reading that paper', '·',
-  'Intelligence is just vibes', '·', 'Let\'s cook something', '·',
-  'Systems that don\'t collapse', '·', 'Human in the loop (barely)', '·',
+  'Investigate, collaborate, or escalate?', '·', 'Is this fact worth checking?', '·',
+  'The timeout never said it failed', '·', '131 / 134 ALFWorld tasks', '·',
+  'Value of information, agent edition', '·', 'Still reading that paper', '·',
+  'Feedback is only useful if it transfers', '·', 'Let\'s cook something', '·',
+  'Explanations should survive ablation', '·', 'Human in the loop (when it matters)', '·',
   'Pickle in the jar when it comes to pickleball', '·',
 ]
 
@@ -154,28 +154,31 @@ function HeroSection() {
         <div className="hero-panel">
           <div className="kicker">
             <span className="kicker__dot" />
-            woman engineer · building AI that's teachable, predictable, and safe to trust
+            woman engineer · studying when AI agents should investigate, collaborate, or escalate
           </div>
           <div className="avatar">BH</div>
           <h1 className="headline">Hi, I'm<br /><span className="headline-gradient">Blessy.</span></h1>
           <p className="subtext">
-            I believe the people who get the most out of AI are the ones who
-            understand how it actually works, well enough to predict what it
-            will say and use it deliberately, not just prompt and hope. I care
-            most about getting that right in high-stakes fields like medicine,
-            where a wrong, confident answer can actually hurt someone.
+            A feedback loop can help an AI agent recover after it fails. But an
+            agent in an unfamiliar situation also has to recognize what it needs
+            to learn before its next decision, and whether to check for itself,
+            ask another agent, or bring in a person. I want agents that can do
+            that, and explain the context, evidence, and assumptions behind their
+            choices so people can examine and correct them.
           </p>
           <div className="research-interests">
             <span className="eyebrow">research interests</span>
             <p>
-              Teachable: how an agent learns from incomplete, human-written
-              rules, like clinical guidelines, and infers the conditions
-              nobody wrote down. Predictable: how it estimates its own
-              confidence and recognizes when a situation falls outside what
-              it was taught, so it pauses or asks instead of guessing.
-              Correctable: what kind of feedback actually helps it recover
-              after a mistake. My work is multi-agent systems, first applied
-              to education, now increasingly aimed at medicine.
+              Agentic AI, decision-making under uncertainty, and teachable AI.
+              Investigate: can an agent tell which missing facts could change
+              its decision and are worth the cost of checking? Collaborate: when
+              does consulting another agent help, and when does it just add
+              delay or shared mistakes? Escalate and explain: can it say what it
+              has established, what's still uncertain, and why a person is needed,
+              and does feedback teach it lessons that carry over to new tasks?
+              It started with an LLM + planner project at ASU, it continues in
+              the multi-agent workflows I build at Qualcomm, and medicine is where
+              I most want to apply it.
             </p>
           </div>
         </div>
@@ -257,13 +260,13 @@ function WhoIAmSection() {
               <span className="id-callout__text">WOMAN ENGINEER, BUILDING AI CLINICIANS CAN TRUST</span>
             </li>
             <li className="id-callout">
-              <span className="id-callout__text">AI AGENTS &amp; LLM SYSTEMS</span>
+              <span className="id-callout__text">LLM + PLANNER SELF-REFLECTION: 131/134 ALFWORLD TASKS</span>
             </li>
             <li className="id-callout">
               <span className="id-callout__text">TEACHING &amp; TECHNICAL WRITING</span>
             </li>
             <li className="id-callout">
-              <span className="id-callout__text">TEACHABLE, PREDICTABLE, CORRECTABLE AI AGENTS</span>
+              <span className="id-callout__text">AGENTS THAT INVESTIGATE, COLLABORATE, OR ESCALATE</span>
             </li>
           </ul>
         </div>
@@ -311,12 +314,12 @@ const NOW = [
   },
   {
     label: 'building',
-    text: 'Multi-agent systems that don\'t fall apart when you look at them wrong.',
+    text: 'Multi-agent workflows and the infrastructure behind them at Qualcomm, with every decision step instrumented so runs can be inspected and reproduced.',
     url: null,
   },
   {
     label: 'questioning',
-    text: 'How much of "intelligence" is just very well-compressed pattern matching.',
+    text: 'Which missing facts are actually worth checking before an agent acts, and when it should ask another agent or a person instead.',
     url: null,
   },
   {
@@ -356,13 +359,23 @@ function NowSection() {
 
 const PROJECTS = [
   {
+    id: 'llm-planner',
+    title: 'Self-Reflective LLM Planner',
+    desc: 'ASU CSE 574. an LLM writes the planning representation, a classical planner searches for a plan, and when planning fails the agent uses feedback to revise its representation. solved 131 of 134 ALFWorld tasks within the plan-length limit.',
+    tech: ['LLMs', 'Classical Planning', 'ALFWorld'],
+    badge: '131 / 134',
+    longest: false,
+    frame: 'where the questions started: recovering after a failure is one thing; noticing the gap that matters before acting is another.',
+    link: null,
+  },
+  {
     id: 'gpt2',
     title: 'GPT-2 from Scratch',
     desc: 'studied the OpenAI paper + Karpathy\'s nanoGPT. built tokenisation, positional embeddings, attention heads from scratch. trained on sample corpora for text generation.',
     tech: ['Python', 'PyTorch', 'Transformers'],
     badge: 'nobody asked',
     longest: false,
-    frame: 'why it\'s here: understanding how a tutoring LLM works under the hood, not just calling an API.',
+    frame: 'why it\'s here: understanding how an LLM actually works under the hood, not just calling an API.',
     link: null,
   },
   {
@@ -372,7 +385,7 @@ const PROJECTS = [
     tech: ['LLM Orchestration', 'Multi-Agent', 'Node.js'],
     badge: 'in progress',
     longest: true,
-    frame: 'the same multi-agent pattern shows up directly in AI tutors that know when to escalate to a human.',
+    frame: 'the same multi-agent pattern behind deciding when to investigate, hand off to another agent, or escalate to a human.',
     link: null,
   },
   {
@@ -727,6 +740,7 @@ const EXPERIENCE = [
     role: 'Engineer',
     period: 'Jun 2025 – present',
     points: [
+      'Building multi-agent workflows and the production infrastructure that supports them, with step-level instrumentation of agent decisions.',
       'Building a CI platform that orchestrates and executes jobs on requested resources using Jenkins pipelines.',
       'Solely architected and maintains the Context Service & CLI (Node.js + MongoDB) for runtime context accessibility.',
       'Built a Template Service (à la GitHub Actions) and enhanced job orchestration.',
@@ -766,7 +780,7 @@ const EDUCATION = [
     degree: 'M.S. Computer Science',
     period: 'Jan 2022 – Dec 2023',
     gpa: '3.94 / 4.0',
-    detail: 'Distributed Database Systems · Software Security · HCI · Data Mining · Statistical ML · Planning & Learning in AI · Semantic Web Mining',
+    detail: 'Distributed Database Systems · Software Security · HCI · Data Mining · Statistical ML · Planning & Learning in AI (LLM + planner self-reflection project) · Semantic Web Mining',
   },
   {
     id: 'vit',
