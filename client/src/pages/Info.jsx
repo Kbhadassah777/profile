@@ -248,7 +248,7 @@ function WhoIAmSection() {
               <span className="id-callout__text">ALMOST 5 YRS BACKEND &amp; CI/CD: QUALCOMM, STAX.AI, RELIANCE JIO</span>
             </li>
             <li className="id-callout">
-              <span className="id-callout__text">ASU MSCS: 3.94 GPA</span>
+              <span className="id-callout__text">ASU MSCS: 3.93 GPA</span>
             </li>
             <li className="id-callout">
               <span className="id-callout__text">GPT-2 FROM SCRATCH, PAPER + KARPATHY INSPIRED</span>
@@ -779,7 +779,7 @@ const EDUCATION = [
     org: 'Arizona State University',
     degree: 'M.S. Computer Science',
     period: 'Jan 2022 – Dec 2023',
-    gpa: '3.94 / 4.0',
+    gpa: '3.93 / 4.0',
     detail: 'Distributed Database Systems · Software Security · HCI · Data Mining · Statistical ML · Planning & Learning in AI (LLM + planner self-reflection project) · Semantic Web Mining',
   },
   {
