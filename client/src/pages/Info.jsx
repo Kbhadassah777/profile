@@ -154,7 +154,7 @@ function HeroSection() {
         <div className="hero-panel">
           <div className="kicker">
             <span className="kicker__dot" />
-            woman engineer · studying when AI agents should investigate, collaborate, or escalate
+            woman engineer · AI agents that investigate, collaborate, or escalate
           </div>
           <div className="avatar">BH</div>
           <h1 className="headline">Hi, I'm<br /><span className="headline-gradient">Blessy.</span></h1>
