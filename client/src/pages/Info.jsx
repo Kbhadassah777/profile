@@ -181,6 +181,20 @@ function HeroSection() {
               I most want to apply it.
             </p>
           </div>
+          <div className="research-interests">
+            <span className="eyebrow">why HCI</span>
+            <p>
+              AI is about to change how people work with computers more
+              drastically than anything since the graphical interface. That
+              change is the main reason I'm drawn to HCI: I want to be part of
+              it, and to help make sure people use these systems well and
+              safely. These models are still largely black boxes, so the
+              interface is where trust gets earned or lost. I want to design
+              the way people and AI agents work together so people can get the
+              most out of them, while still seeing enough of what's going on
+              inside to know when to trust them and when to step in.
+            </p>
+          </div>
         </div>
       </div>
       <span className="section__watermark" aria-hidden="true">BLESSY</span>
