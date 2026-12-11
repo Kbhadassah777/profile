@@ -192,14 +192,14 @@ function HeroSection() {
             </p>
             <ul className="research-why">
               <li>
-                <b>HCI.</b> Design how people and AI agents work together, so
-                people can get the most out of them and still see enough to
-                know when to trust them and when to step in.
-              </li>
-              <li>
                 <b>Predictable agents.</b> Make agent behavior more consistent
                 and deterministic in high-stakes settings like medicine, where
                 the same situation should lead to the same, explainable decision.
+              </li>
+              <li>
+                <b>HCI.</b> Design how people and AI agents work together, so
+                people can get the most out of them and still see enough to
+                know when to trust them and when to step in.
               </li>
               <li>
                 <b>Teachable AI.</b> Build agents that learn from feedback in
