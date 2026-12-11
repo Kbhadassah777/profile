@@ -1484,3 +1484,20 @@
   .card     { padding: 20px 16px; }
   .lmk-block { padding: 22px 16px; }
 }
+
+.research-why {
+  list-style: none;
+  margin-top: 10px;
+  max-width: 56ch;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.research-why li {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--ink);
+  padding-left: 14px;
+  border-left: 2px solid var(--blue);
+}
+.research-why b { font-weight: 600; }

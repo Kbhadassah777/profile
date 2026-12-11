@@ -182,18 +182,31 @@ function HeroSection() {
             </p>
           </div>
           <div className="research-interests">
-            <span className="eyebrow">why HCI</span>
+            <span className="eyebrow">why this work</span>
             <p>
               AI is about to change how people work with computers more
-              drastically than anything since the graphical interface. That
-              change is the main reason I'm drawn to HCI: I want to be part of
-              it, and to help make sure people use these systems well and
-              safely. These models are still largely black boxes, so the
-              interface is where trust gets earned or lost. I want to design
-              the way people and AI agents work together so people can get the
-              most out of them, while still seeing enough of what's going on
-              inside to know when to trust them and when to step in.
+              drastically than anything since the graphical interface, and I
+              want to be part of that change and help it go well. Today these
+              systems are still largely black boxes. I want to make them less
+              of one, in three ways:
             </p>
+            <ul className="research-why">
+              <li>
+                <b>HCI.</b> Design how people and AI agents work together, so
+                people can get the most out of them and still see enough to
+                know when to trust them and when to step in.
+              </li>
+              <li>
+                <b>Predictable agents.</b> Make agent behavior more consistent
+                and deterministic in high-stakes settings like medicine, where
+                the same situation should lead to the same, explainable decision.
+              </li>
+              <li>
+                <b>Teachable AI.</b> Build agents that learn from feedback in
+                ways people can inspect, test, and correct, so that what they
+                learned is visible rather than buried inside the model.
+              </li>
+            </ul>
           </div>
         </div>
       </div>
