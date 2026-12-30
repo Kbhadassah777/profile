@@ -853,3 +853,8 @@
   transform: rotate(-3deg);
 }
 .blog-article__body ul.reading-list b { font-weight: 600; }
+
+/* Blog pages: keep home / writing links visible on phones */
+@media (max-width: 768px) {
+  .blog-page .nav__links { display: flex; gap: 18px; }
+}
