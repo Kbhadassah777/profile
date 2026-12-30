@@ -217,40 +217,8 @@ function HeroSection() {
 
 // ── Section 2: Who I Am ──────────────────────────────────────────────────────
 
-const FACTS = [
-  {
-    fact: 'I have shipped production code at 3am.',
-    answer: true,
-    sarcasm: "the server didn't care about my sleep schedule.",
-  },
-  {
-    fact: 'I prefer tabs over spaces.',
-    answer: false,
-    sarcasm: 'obviously spaces. obviously.',
-  },
-]
-
 function WhoIAmSection() {
   const [ref, revealed] = useScrollReveal()
-  const [idx, setIdx] = useState(0)
-  const [answered, setAnswered] = useState(null)
-  const [reaction, setReaction] = useState('')
-
-  function handleAnswer(choice) {
-    if (answered !== null) return
-    const isRight = choice === FACTS[idx].answer
-    setAnswered(choice)
-    setReaction(
-      isRight
-        ? `correct. ${FACTS[idx].sarcasm}`
-        : `wrong. ${FACTS[idx].sarcasm}`
-    )
-    setTimeout(() => {
-      setIdx(i => (i + 1) % FACTS.length)
-      setAnswered(null)
-      setReaction('')
-    }, 1200)
-  }
 
   return (
     <section className="section section--gray" id="about">
@@ -291,34 +259,6 @@ function WhoIAmSection() {
               <span className="id-callout__text">AGENTS THAT INVESTIGATE, COLLABORATE, OR ESCALATE</span>
             </li>
           </ul>
-        </div>
-
-        <div className="fact-cards">
-          {FACTS.map((f, i) => (
-            <div className="card" key={i} style={{ '--i': i }}>
-              <p style={{ fontSize: 16, fontWeight: 400, marginBottom: 8 }}>{f.fact}</p>
-              <p style={{ fontSize: 13, color: 'var(--muted)' }}>{f.sarcasm}</p>
-            </div>
-          ))}
-        </div>
-
-        <div className="game">
-          <p className="game__question">{FACTS[idx].fact}</p>
-          <div className="game__buttons">
-            <button
-              className={`game__btn ${answered === true ? 'game__btn--purple' : ''}`}
-              onClick={() => handleAnswer(true)}
-            >
-              True
-            </button>
-            <button
-              className={`game__btn ${answered === false ? 'game__btn--purple' : ''}`}
-              onClick={() => handleAnswer(false)}
-            >
-              False
-            </button>
-          </div>
-          <p className="game__reaction">{reaction}</p>
         </div>
       </div>
       <span className="section__watermark" aria-hidden="true">FACTS</span>
