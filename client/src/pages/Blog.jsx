@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { WRITINGS } from '../data/writings/index.js'
 import '../styles/blog.css'
+import { ReadingProgress, SectionNav, NotesViewer, DeskBackdrop, IntentSimDemo } from './PostExtras.jsx'
+import { withSectionIds, splitAtViewers } from './postSections.js'
 
 function formatDate(str) {
   if (!str) return ''
@@ -114,8 +116,13 @@ function PostView({ slug }) {
       .catch(() => {})
   }, [slug])
 
+  const interactive = !!meta?.interactive && !post?.content && !!meta?.content
+  const prepared = interactive ? withSectionIds(meta.content) : null
+
   return (
-    <div className="blog-page">
+    <div className={`blog-page ${interactive && meta.backdrop === 'desk' ? 'blog-page--desk' : ''}`}>
+      {interactive && meta.backdrop === 'desk' && <DeskBackdrop />}
+      {interactive && <ReadingProgress />}
       <BlogNav />
       <main className="blog-main blog-main--post">
         <Link to="/blog" className="blog-back">← back to writing</Link>
@@ -140,7 +147,20 @@ function PostView({ slug }) {
               )}
             </header>
 
-            {(post?.content || meta?.content)
+            {interactive && !meta.hideSectionNav && <SectionNav sections={prepared.sections.filter(s => !(meta.navExclude || []).includes(s.id))} />}
+
+            {interactive
+              ? (
+                <div className="blog-article__body">
+                  {splitAtViewers(prepared.html).map((part, i) => {
+                    if (part.viewer) return <NotesViewer key={i} id={part.viewer.id} label={part.viewer.label} />
+                    if (part.widget === 'intent-sim') return <IntentSimDemo key={i} />
+                    if (part.widget) return null
+                    return <div key={i} className="blog-article__chunk" dangerouslySetInnerHTML={{ __html: part.html }} />
+                  })}
+                </div>
+              )
+              : (post?.content || meta?.content)
               ? <div className="blog-article__body" dangerouslySetInnerHTML={{ __html: post?.content || meta.content }} />
               : (
                 <div className="blog-article__fallback">

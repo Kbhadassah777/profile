@@ -9,6 +9,7 @@ const BASE_URL = 'https://kbhadassah777.github.io/profile'
 const SITE_NAME = 'Blessy Hadassa Konedana'
 
 const writingIds = [
+  'think-first-or-ask-first',
   'tutor-copilot-analysis',
   'multiagent-tutoring',
   'multiagent-cost',
