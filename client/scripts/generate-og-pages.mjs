@@ -42,7 +42,7 @@ for (const id of writingIds) {
   const desc    = escAttr(w.desc || '')
   const urlPath = w.route || `/blog/${w.id}`
   const url     = `${BASE_URL}${urlPath}`
-  const image   = `${BASE_URL}/og-image.png`
+  const image   = `${BASE_URL}/${w.ogImage || 'og-image.png'}`
 
   const ogTags = `
     <meta name="description" content="${desc}">
@@ -52,6 +52,8 @@ for (const id of writingIds) {
     <meta property="og:description" content="${desc}">
     <meta property="og:url" content="${url}">
     <meta property="og:image" content="${image}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${title}">
     <meta name="twitter:description" content="${desc}">

@@ -11,6 +11,7 @@ export default {
   date: '2026-12-29T12:00:00',
   interactive: true,
   hideSectionNav: true,
+  ogImage: 'og/think-first-or-ask-first.jpg',
   backdrop: 'desk',
   content: `
 <p class="blog-article__byline">Blessy Hadassa Konedana</p>
@@ -77,11 +78,12 @@ export default {
 
 <h2>What I am reading next</h2>
 
-<p>Next, I am reading what the same authors did after this paper.</p>
-
 <ul class="reading-list">
-  <li><b><a href="https://arxiv.org/abs/2410.13788" target="_blank" rel="noopener noreferrer">Modeling Future Conversation Turns to Teach LLMs to Ask Clarifying Questions</a></b> (Zhang, Knox and Choi, ICLR 2025). Instead of judging a reply only on what came before it, they judge it by how the conversation goes afterwards, with simulated users who each mean something different. I want to see whether it gets closer to what real people mean.</li>
+  <li>I am now reading <b><a href="https://arxiv.org/abs/2604.02485" target="_blank" rel="noopener noreferrer">Failing to Falsify</a></b> (Jhaveri, GX-Chen, Sucholutsky and Choi, 2026). It looks at whether language models only test ideas they already believe. I want to see how that connects to a model being sure and wrong.</li>
+  <li>After that, I plan to read <b><a href="https://arxiv.org/abs/2609.32255" target="_blank" rel="noopener noreferrer">Clarify the User or Verify the World?</a></b> (Li, Zhang, Xiao and Deng, 2026). Asking a person is not always the right check. Sometimes the answer is out in the world, and the agent should go and look. I want to understand how an agent can tell which one it needs.</li>
 </ul>
+
+<p>Together, these take me from how a model reasons, to when it should ask, to how it should check itself.</p>
 
 <h2>Papers</h2>
 
