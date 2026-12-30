@@ -8,7 +8,7 @@ export default {
   feedUrl: null,
   desc: 'Notes on two papers: one gets a model to think before it answers, the other gets it to ask.',
   thumbnail: null,
-  date: '2026-12-29T12:00:00',
+  date: '2026-12-27T12:00:00',
   interactive: true,
   hideSectionNav: true,
   ogImage: 'og/think-first-or-ask-first.jpg',
