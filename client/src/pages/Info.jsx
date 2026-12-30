@@ -224,11 +224,6 @@ const FACTS = [
     sarcasm: "the server didn't care about my sleep schedule.",
   },
   {
-    fact: 'I have read an entire ML paper for fun.',
-    answer: true,
-    sarcasm: 'voluntarily. no one asked.',
-  },
-  {
     fact: 'I prefer tabs over spaces.',
     answer: false,
     sarcasm: 'obviously spaces. obviously.',
@@ -284,7 +279,7 @@ function WhoIAmSection() {
               <span className="id-callout__text">MULTI-AGENT SAAS ARCHITECTURE</span>
             </li>
             <li className="id-callout">
-              <span className="id-callout__text">WOMAN ENGINEER, BUILDING AI CLINICIANS CAN TRUST</span>
+              <span className="id-callout__text">PREDICTABLE AI FOR HIGH-STAKES SETTINGS</span>
             </li>
             <li className="id-callout">
               <span className="id-callout__text">LLM + PLANNER SELF-REFLECTION: 131/134 ALFWORLD TASKS</span>
